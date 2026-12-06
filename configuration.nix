@@ -93,6 +93,8 @@ in
     git
   ];
 
+  services.postgresql.package = pkgs.postgresql_14;
+
   sops = {
     defaultSopsFile = secrets/all.yaml;
     age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];

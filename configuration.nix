@@ -95,7 +95,7 @@ in
     (let
       # XXX specify the postgresql package you'd like to upgrade to.
       # Do not forget to list the extensions you need.
-      newPostgres = pkgs.postgresql_15;
+      newPostgres = pkgs.postgresql_16;
       cfg = config.services.postgresql;
     in pkgs.writeScriptBin "upgrade-pg-cluster" ''
       set -eux
@@ -120,7 +120,7 @@ in
     '')
   ];
 
-  services.postgresql.package = pkgs.postgresql_14;
+  services.postgresql.package = pkgs.postgresql_15;
 
   sops = {
     defaultSopsFile = secrets/all.yaml;

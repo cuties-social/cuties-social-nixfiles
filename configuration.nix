@@ -461,7 +461,6 @@ in
     };
   };
 
-  services.journald.extraConfig = "SystemMaxUse=512M";
   services.logrotate.settings.nginx = {
     frequency = "daily";
     rotate = "14";
